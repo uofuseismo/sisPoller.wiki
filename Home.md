@@ -62,7 +62,7 @@ Note, the following is not tested.  As any the SIS poller user you can run the f
     # Purpose: Creates the database containing the SIS file and the last  update.
 
     TARGET_DIRECTORY=./
-    TABLE_NAME=xmlUpdates.sqlite3
+    TABLE_NAME=sisXMLUpdates.sqlite3
 
     if [ ! -d ${TARGET_DIRECTORY} ]; then
        mkdir -p ${TARGET_DIRECTORY}
