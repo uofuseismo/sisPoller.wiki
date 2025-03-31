@@ -52,7 +52,7 @@ where createDatabase.sql assumes you have defined read\_write and read\_only rol
     GRANT read_only TO sis_poller_viewer;
 
 
-Should you not have these read\_write and read\_only roles 
+Should you not have these read\_write and read\_only roles, then you will have to uncomment the appropriate lines above.
 
 ## SQLite3
 
